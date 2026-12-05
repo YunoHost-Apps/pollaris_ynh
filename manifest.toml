@@ -73,5 +73,5 @@ ram.runtime = "50M"
     type = "postgresql"
 
     [resources.composer]
-    version = "2.10.3"
+    version = "2.11.3"
     
